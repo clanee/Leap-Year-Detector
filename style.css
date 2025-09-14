@@ -1,0 +1,20 @@
+body {
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  margin: auto;
+}
+
+p {
+  font-size: 20px;
+}
+
+#rslt {
+  color: chartreuse;
+}
+
+p,
+input {
+  margin: 20px 0 20px 0;
+  text-align: center;
+}
